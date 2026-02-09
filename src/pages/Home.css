@@ -1,11 +1,11 @@
 .home {
-    margin-top: 45px;
+    margin-top: 36px;
 }
 
 .hero-search {
     position: relative;
     background: var(--booking-blue);
-    padding: var(--spacing-md) 0;
+    padding: 8px 0;
     overflow: hidden;
 }
 
@@ -38,22 +38,22 @@
 
 .hero-title {
     color: white;
-    font-size: 1.25rem;
+    font-size: 1rem;
     font-weight: 700;
-    margin-bottom: 6px;
+    margin-bottom: 3px;
     text-align: center;
 }
 
 .hero-subtitle {
     color: rgba(255, 255, 255, 0.95);
-    font-size: 0.85rem;
+    font-size: 0.75rem;
     text-align: center;
-    margin-bottom: var(--spacing-md);
+    margin-bottom: 8px;
 }
 
 .search-box {
     background: white;
-    padding: var(--spacing-sm);
+    padding: 8px;
     border-radius: var(--border-radius-md);
     box-shadow: var(--shadow-lg);
     max-width: 1100px;
@@ -64,17 +64,17 @@
 
 .search-tabs {
     display: flex;
-    gap: 4px;
+    gap: 2px;
     margin-bottom: 6px;
 }
 
 .search-tab {
     flex: 1;
-    padding: 6px 12px;
+    padding: 4px 8px;
     background: none;
     border: none;
     border-bottom: 2px solid transparent;
-    font-size: 0.8rem;
+    font-size: 0.7rem;
     font-weight: 500;
     color: var(--gray-600);
     cursor: pointer;
@@ -92,33 +92,33 @@
 
 .search-form-main {
     background: white;
-    padding: var(--spacing-sm);
+    padding: 6px;
     border-radius: var(--border-radius-sm);
 }
 
 .search-inputs-main {
     display: grid;
     grid-template-columns: 2fr 1fr 1fr 1fr;
-    gap: 6px;
-    margin-bottom: var(--spacing-sm);
+    gap: 3px;
+    margin-bottom: 6px;
 }
 
 .search-field {
     display: flex;
     flex-direction: column;
-    gap: 4px;
+    gap: 2px;
 }
 
 .search-field label {
-    font-size: 0.75rem;
+    font-size: 0.65rem;
     font-weight: 600;
     color: var(--gray-900);
 }
 
 .search-field input,
 .search-field select {
-    padding: 6px 10px;
-    font-size: 0.85rem;
+    padding: 4px 6px;
+    font-size: 0.75rem;
 }
 
 .search-btn-main {

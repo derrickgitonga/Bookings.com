@@ -6,14 +6,14 @@
     z-index: 1000;
     background: var(--booking-blue);
     border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    box-shadow: var(--shadow-sm);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 .nav-container {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 8px var(--spacing-lg);
+    padding: 4px var(--spacing-md);
     max-width: 1400px;
     margin: 0 auto;
 }
@@ -21,10 +21,10 @@
 .logo {
     display: flex;
     align-items: center;
-    gap: var(--spacing-sm);
+    gap: 4px;
     font-family: 'Poppins', sans-serif;
     font-weight: 700;
-    font-size: 1.25rem;
+    font-size: 0.9rem;
     color: white;
     transition: var(--transition-fast);
 }
@@ -34,7 +34,7 @@
 }
 
 .logo-icon {
-    font-size: 1.5rem;
+    font-size: 1rem;
 }
 
 .logo-text {
@@ -60,15 +60,14 @@
 .nav-links {
     display: flex;
     align-items: center;
-    gap: var(--spacing-sm);
-    list-style: none;
+    gap: 4px;
 }
 
 .nav-links a {
     font-weight: 500;
-    font-size: 0.85rem;
+    font-size: 0.75rem;
     color: white;
-    padding: 5px 10px;
+    padding: 3px 6px;
     border-radius: var(--border-radius-sm);
     transition: var(--transition-base);
 }
@@ -79,10 +78,10 @@
 
 .btn-text {
     font-weight: 500;
-    font-size: 0.85rem;
+    font-size: 0.75rem;
     color: white;
     background: none;
-    padding: 5px 10px;
+    padding: 3px 6px;
     border-radius: var(--border-radius-sm);
 }
 
@@ -90,10 +89,14 @@
     background: rgba(255, 255, 255, 0.15);
 }
 
-.nav-links .btn-primary {
-    background: white;
-    color: var(--booking-blue);
+.btn-primary {
     font-weight: 600;
+    font-size: 0.75rem;
+    color: white;
+    background: var(--sunset-orange);
+    padding: 4px 10px;
+    border-radius: var(--border-radius-sm);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 .nav-links .btn-primary:hover {

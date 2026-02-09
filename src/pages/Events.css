@@ -1,11 +1,11 @@
 .events-page {
-    margin-top: 50px;
+    margin-top: 36px;
 }
 
 .events-hero {
     position: relative;
     background: var(--booking-blue);
-    padding: var(--spacing-md) 0;
+    padding: 6px 0;
     text-align: center;
     color: white;
     overflow: hidden;
@@ -27,14 +27,14 @@
     position: relative;
     z-index: 2;
     color: white;
-    font-size: 1.5rem;
-    margin-bottom: 4px;
+    font-size: 1.1rem;
+    margin-bottom: 2px;
 }
 
 .events-hero p {
     position: relative;
     z-index: 2;
-    font-size: 0.85rem;
+    font-size: 0.75rem;
 }
 
 .events-intro {

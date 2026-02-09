@@ -235,7 +235,7 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: var(--booking-blue);
+  background: #000000;
   color: white;
   padding: 6px 10px;
   border-radius: var(--border-radius-sm) var(--border-radius-sm) var(--border-radius-sm) 0;
