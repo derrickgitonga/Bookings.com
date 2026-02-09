@@ -1,5 +1,5 @@
 .staycations-page {
-    margin-top: 70px;
+    margin-top: 45px;
 }
 
 .staycations-grid {
@@ -26,7 +26,13 @@
 .staycation-image {
     width: 100%;
     height: 220px;
-    background: linear-gradient(135deg, var(--earth-brown), var(--sand));
+    background-size: cover;
+    background-position: center;
+    transition: transform var(--transition-slow);
+}
+
+.staycation-card:hover .staycation-image {
+    transform: scale(1.05);
 }
 
 .staycation-content {

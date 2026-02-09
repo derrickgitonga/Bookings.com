@@ -1,22 +1,22 @@
 .hotels-page {
-    margin-top: 70px;
+    margin-top: 45px;
 }
 
 .search-section {
-    background: linear-gradient(135deg, var(--sky-blue), var(--ocean-blue));
-    padding: var(--spacing-3xl) 0;
+    background: var(--booking-blue);
+    padding: var(--spacing-md) 0;
     color: white;
 }
 
 .search-title {
-    font-size: clamp(2rem, 4vw, 3rem);
+    font-size: 1.5rem;
     text-align: center;
-    margin-bottom: var(--spacing-2xl);
+    margin-bottom: var(--spacing-sm);
 }
 
 .search-form {
     background: white;
-    padding: var(--spacing-xl);
+    padding: var(--spacing-sm);
     border-radius: var(--border-radius-lg);
     box-shadow: var(--shadow-xl);
 }
@@ -24,8 +24,8 @@
 .search-inputs {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: var(--spacing-md);
-    margin-bottom: var(--spacing-lg);
+    gap: 6px;
+    margin-bottom: var(--spacing-sm);
 }
 
 .search-input-group {
@@ -35,17 +35,17 @@
 }
 
 .search-input-group label {
-    font-size: 0.9rem;
+    font-size: 0.75rem;
     font-weight: 600;
     color: var(--dark-text);
 }
 
 .search-input-group input,
 .search-input-group select {
-    padding: 12px 16px;
+    padding: 6px 10px;
     border: 2px solid #e0e0e0;
     border-radius: var(--border-radius-sm);
-    font-size: 1rem;
+    font-size: 0.85rem;
     transition: var(--transition-base);
 }
 
@@ -57,8 +57,8 @@
 
 .btn-search {
     width: 100%;
-    padding: 16px;
-    font-size: 1.125rem;
+    padding: 8px;
+    font-size: 0.85rem;
 }
 
 .results-section {
@@ -172,8 +172,14 @@
 .hotel-image {
     width: 280px;
     height: 220px;
-    background: linear-gradient(135deg, var(--sage-green), var(--forest-green));
+    background-size: cover;
+    background-position: center;
     flex-shrink: 0;
+    transition: transform var(--transition-slow);
+}
+
+.hotel-card:hover .hotel-image {
+    transform: scale(1.05);
 }
 
 .hotel-details {
@@ -207,10 +213,10 @@
 
 .rating-badge {
     display: inline-block;
-    background: var(--ocean-blue);
+    background: var(--booking-blue);
     color: white;
     padding: 8px 12px;
-    border-radius: var(--border-radius-sm);
+    border-radius: var(--border-radius-sm) var(--border-radius-sm) var(--border-radius-sm) 0;
     font-weight: 700;
     font-size: 1.125rem;
     margin-bottom: var(--spacing-xs);
@@ -266,8 +272,8 @@
 .price-amount {
     font-size: 2rem;
     font-weight: 800;
-    color: var(--forest-green);
-    font-family: 'Playfair Display', serif;
+    color: var(--booking-blue);
+    font-family: 'Poppins', sans-serif;
 }
 
 .price-period {
