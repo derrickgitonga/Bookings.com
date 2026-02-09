@@ -1,0 +1,8 @@
+.tour-detail-page {
+    margin-top: 90px;
+    padding: var(--spacing-2xl) 0;
+}
+
+.tour-detail-page h1 {
+    margin-bottom: var(--spacing-lg);
+}
